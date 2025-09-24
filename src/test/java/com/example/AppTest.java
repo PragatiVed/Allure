@@ -24,4 +24,12 @@ public class AppTest {
         int sub = a - b;
         assertEquals(sub, 10, "Sub should be 10");
     }
+     @Test
+    @Description("Simple test to check multiplication")
+    public void testMul() {
+        int a = 20;
+        int b = 10;
+        int mul = a * b;
+        assertEquals(mul, 200, "Mul should be 200");
+    }
 }
